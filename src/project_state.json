@@ -1,0 +1,149 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "GURURAJ EXPORTS - Professional egg export website specializing in table eggs, featuring product showcase, detailed quote request form with quantity/delivery specification, About Us, Why Choose Us, and Certifications sections",
+  "architectural_notes": [
+    "Export-style professional website design for B2B international business",
+    "Focus on table eggs as primary product offering",
+    "Quote request system for customer inquiries with detailed specifications"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-home-page-with-a-professional-hero-section-featuring-gururaj-exports-branding-and-key-messaging-about-egg-export-services",
+      "title": "Create a home page with a professional hero section featuring GURURAJ EXPORTS branding and key messaging about egg export services",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-products-services-page-showcasing-table-eggs-with-descriptions-and-product-images",
+      "title": "Build a Products/Services page showcasing table eggs with descriptions and product images",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-detailed-quote-request-form-where-customers-can-specify-product-quantities-delivery-locations-contact-details-and-additional-requirements",
+      "title": "Implement a detailed quote request form where customers can specify product quantities, delivery locations, contact details, and additional requirements",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-about-us-section-with-company-information-and-background-about-gururaj-exports",
+      "title": "Create an About Us section with company information and background about GURURAJ EXPORTS",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-why-choose-us-section-highlighting-key-advantages-and-differentiators-of-gururaj-exports",
+      "title": "Build a Why Choose Us section highlighting key advantages and differentiators of GURURAJ EXPORTS",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-certifications-and-quality-standards-section-showcasing-credentials-and-compliance",
+      "title": "Add a Certifications and Quality Standards section showcasing credentials and compliance",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-contact-information-section-with-company-details-and-ways-to-reach-gururaj-exports",
+      "title": "Add a contact information section with company details and ways to reach GURURAJ EXPORTS",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-professional-export-business-visual-design-with-a-distinctive-sophisticated-style-that-conveys-trust-and-international-trade-expertise-through-consistent-colors-typography-and-layout-patterns",
+      "title": "Apply a professional export business visual design with a distinctive, sophisticated style that conveys trust and international trade expertise through consistent colors, typography, and layout patterns",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-contact-email-address-to-gururajxports-gmail-com-in-the-contactinfo-component",
+      "title": "Update the contact email address to gururajXports@gmail.com in the ContactInfo component",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-email-address-to-gururajxports-gmail-com-in-the-layout-footer-component",
+      "title": "Update the email address to gururajXports@gmail.com in the Layout footer component",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-any-email-references-in-the-quoterequest-page-to-display-gururajxports-gmail-com-as-the-contact-email-for-support-or-inquiries",
+      "title": "Update any email references in the QuoteRequest page to display gururajXports@gmail.com as the contact email for support or inquiries",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create home page with hero section for GURURAJ EXPORTS",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Build products/services page showcasing table eggs with descriptions and images",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Implement detailed quote request form with quantity and delivery location fields",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Create About Us section with company information",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Build Why Choose Us section highlighting key advantages",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Add Certifications/Quality Standards display section",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Add contact information section",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "projectName": "GURURAJ EXPORTS",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Update email address to gururajXports@gmail.com",
+  "requirements": [
+    {
+      "id": "REQ-9",
+      "summary": "Update the contact email address to gururajXports@gmail.com in the ContactInfo component",
+      "acceptanceCriteria": [
+        "The ContactInfo component displays gururajXports@gmail.com as the contact email",
+        "The email is clickable with a mailto: link to gururajXports@gmail.com"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ContactInfo.tsx",
+          "operation": "modify",
+          "description": "Update the email address displayed in the ContactInfo component from the current email to gururajXports@gmail.com. Ensure the mailto: link uses the new email address while preserving all existing functionality, icons, and layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Update the email address to gururajXports@gmail.com in the Layout footer component",
+      "acceptanceCriteria": [
+        "The footer in the Layout component displays gururajXports@gmail.com as the contact email",
+        "The email link in the footer uses gururajXports@gmail.com"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "modify",
+          "description": "Update the email address in the footer section of the Layout component to gururajXports@gmail.com. Ensure the email link includes the correct mailto: reference while maintaining existing footer structure, styling, and other contact information."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Update any email references in the QuoteRequest page to display gururajXports@gmail.com as the contact email for support or inquiries",
+      "acceptanceCriteria": [
+        "If the QuoteRequest form displays a contact email, it shows gururajXports@gmail.com",
+        "All email references throughout the QuoteRequest page use the updated email address"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/QuoteRequest.tsx",
+          "operation": "modify",
+          "description": "Review the QuoteRequest page for any displayed contact email addresses or support email references. Update any found instances to gururajXports@gmail.com while preserving all form functionality, validation, and submission logic."
+        }
+      ]
+    }
+  ]
+}

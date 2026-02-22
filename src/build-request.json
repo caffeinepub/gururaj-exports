@@ -1,0 +1,78 @@
+{
+  "kind": "build_request",
+  "title": "Update email address to gururajXports@gmail.com",
+  "projectName": "GURURAJ EXPORTS",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-9",
+      "text": "Update the contact email address to gururajXports@gmail.com in the ContactInfo component",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-recent-1",
+          "msg-recent-2"
+        ],
+        "quotes": [
+          "Change email to gururajXports@gmail.com",
+          "Both"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The ContactInfo component displays gururajXports@gmail.com as the contact email",
+        "The email is clickable with a mailto: link to gururajXports@gmail.com"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Update the email address to gururajXports@gmail.com in the Layout footer component",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-recent-1",
+          "msg-recent-2"
+        ],
+        "quotes": [
+          "Change email to gururajXports@gmail.com",
+          "Both"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The footer in the Layout component displays gururajXports@gmail.com as the contact email",
+        "The email link in the footer uses gururajXports@gmail.com"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Update any email references in the QuoteRequest page to display gururajXports@gmail.com as the contact email for support or inquiries",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-recent-1",
+          "msg-recent-2"
+        ],
+        "quotes": [
+          "Change email to gururajXports@gmail.com",
+          "Both"
+        ]
+      },
+      "acceptanceCriteria": [
+        "If the QuoteRequest form displays a contact email, it shows gururajXports@gmail.com",
+        "All email references throughout the QuoteRequest page use the updated email address"
+      ]
+    }
+  ],
+  "constraints": [
+    "Preserve all existing functionality in the contact and quote request components",
+    "Maintain existing email formatting and link behavior (mailto: links)"
+  ],
+  "nonGoals": [
+    "Changing the backend data model or inquiry submission logic",
+    "Modifying other contact information (phone, address)",
+    "Adding email validation or verification features"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, defining routes for Home, Products, Quote Request, and About pages with Layout wrapper.",
+  "frontend/src/components/Layout.tsx": "Reusable layout component providing consistent header navigation with logo, mobile menu, and footer with company info, quick links, contact details (gururajXports@gmail.com), and caffeine.ai attribution.",
+  "frontend/src/pages/Home.tsx": "Home page featuring hero section with company branding, stats showcase, and integrated WhyChooseUs, Certifications, and ContactInfo components.",
+  "frontend/src/pages/Products.tsx": "Products page showcasing premium table eggs with detailed descriptions, quality features, product specifications, and export-grade packaging information.",
+  "frontend/src/pages/QuoteRequest.tsx": "Comprehensive quote request form with validation, collecting customer contact info, product quantity, delivery location, and additional requirements, submitting to backend via submitInquiry, with support email (gururajXports@gmail.com) displayed at bottom.",
+  "frontend/src/pages/About.tsx": "About page presenting company story, mission, vision, and core values highlighting GURURAJ EXPORTS' expertise and commitment to excellence.",
+  "frontend/src/components/WhyChooseUs.tsx": "Component displaying six key competitive advantages with icons including quality assurance, timely delivery, international standards, cold chain excellence, expert team, and global reach.",
+  "frontend/src/components/Certifications.tsx": "Component showcasing four major certifications (ISO 9001, HACCP, FSSAI, Export Compliance) with icons and descriptions emphasizing quality standards.",
+  "frontend/src/components/ContactInfo.tsx": "Contact information component displaying email (gururajXports@gmail.com), phone, and address with call-to-action button linking to quote request page.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for fetching user inquiries and current inquiry data from backend with error handling.",
+  "frontend/src/index.css": "Global styles with OKLCH color system using warm earth tones (browns and golds) for professional export business aesthetic in both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration with custom color palette, Inter font family, and extended design tokens for professional export business theme."
+}

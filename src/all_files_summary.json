@@ -1,0 +1,23 @@
+{
+  "backend/main.mo": "Motoko actor implementing a sales inquiry system with types for Location, ContactPerson, ProductQuantity, and SalesInquiry. Provides functions to submit, retrieve, update, and cancel inquiries with status tracking (pending, reviewed, quoted, closed).",
+  "feature_evidence.json": "Feature evidence report documenting three completed features updating the contact email to gururajXports@gmail.com across ContactInfo, Layout footer, and QuoteRequest page components.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of all frontend source files describing the purpose and key features of each component, page, hook, and configuration file in the application.",
+  "frontend/index.css": "Tailwind CSS base styles defining CSS custom properties for light and dark themes using OKLCH color system with neutral grayscale palette and chart colors.",
+  "frontend/index.html": "HTML entry point for the GURURAJ EXPORTS application with root div and module script loading main.tsx.",
+  "frontend/src/App.tsx": "Main app component configuring TanStack Router with routes for Home, Products, QuoteRequest, and About pages, all wrapped in Layout component.",
+  "frontend/src/components/Certifications.tsx": "Component displaying four certification cards (ISO 9001, HACCP, FSSAI, Export Compliance) with icons and descriptions in a responsive grid layout.",
+  "frontend/src/components/ContactInfo.tsx": "Contact section component showing email (gururajXports@gmail.com), phone, and address with icons, plus a call-to-action button navigating to quote request page.",
+  "frontend/src/components/Layout.tsx": "Layout wrapper providing sticky header with logo, desktop/mobile navigation, and footer with company info, social links, quick links, and contact details (gururajXports@gmail.com).",
+  "frontend/src/components/WhyChooseUs.tsx": "Component showcasing six competitive advantages (Quality Assurance, Timely Delivery, International Standards, Cold Chain Excellence, Expert Team, Global Reach) in a responsive card grid.",
+  "frontend/src/hooks/useActor.ts": "Custom React hook that creates and manages an authenticated or anonymous backend actor using Internet Identity, with automatic query invalidation when the actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides Internet Identity authentication context and hooks for login/logout functionality with AuthClient integration, including identity persistence and delegation validation.",
+  "frontend/src/hooks/useQueries.ts": "Defines React Query hooks for fetching user sales inquiries (all inquiries and current inquiry) from the backend actor.",
+  "frontend/src/index.css": "Tailwind CSS configuration with custom CSS variables defining a warm earth-toned color scheme (browns, beiges, gold) for both light and dark modes, suitable for an export business theme.",
+  "frontend/src/main.tsx": "Application entry point that sets up React Query client and Internet Identity provider, then renders the main App component.",
+  "frontend/src/pages/About.tsx": "About page component displaying company story, mission, vision, and values for GURURAJ EXPORTS egg export business with icon-decorated sections.",
+  "frontend/src/pages/Home.tsx": "Homepage component featuring a hero section with CTA buttons, statistics grid, and sections for why choose us, certifications, and contact information for the egg export business.",
+  "frontend/src/pages/Products.tsx": "Products page showcasing premium table eggs with detailed specifications, quality features (packaging, temperature control, certifications), and product specifications grid.",
+  "frontend/src/pages/QuoteRequest.tsx": "React component that renders a quote request form for egg exports, collecting contact information, delivery location, product quantity, and additional requirements, then submits the inquiry via the backend actor.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration file defining custom color scheme using OKLCH color space, typography settings, container queries, animations, and design tokens for a professional UI theme.",
+  "project_state.json": "Project metadata tracking the implementation state of GURURAJ EXPORTS website features, including home page, products showcase, quote request form, about/certifications sections, and contact information with version 5 of the project state."
+}

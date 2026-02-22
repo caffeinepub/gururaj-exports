@@ -1,0 +1,59 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-contact-email-address-to-gururajxports-gmail-com-in-the-contactinfo-component",
+      "featureTitle": "Update the contact email address to gururajXports@gmail.com in the ContactInfo component",
+      "files": [
+        "frontend/src/components/ContactInfo.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-update-the-email-address-to-gururajxports-gmail-com-in-the-layout-footer-component",
+      "featureTitle": "Update the email address to gururajXports@gmail.com in the Layout footer component",
+      "files": [
+        "frontend/src/components/Layout.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-update-any-email-references-in-the-quoterequest-page-to-display-gururajxports-gmail-com-as-the-contact-email-for-support-or-inquiries",
+      "featureTitle": "Update any email references in the QuoteRequest page to display gururajXports@gmail.com as the contact email for support or inquiries",
+      "files": [
+        "frontend/src/pages/QuoteRequest.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

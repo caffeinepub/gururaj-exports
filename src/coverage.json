@@ -1,0 +1,62 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-22T23:28:05.087Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 3,
+    "implemented": 3,
+    "items": [
+      {
+        "id": "REQ-10",
+        "summary": "Update the email address to gururajXports@gmail.com in the Layout footer component",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/Layout.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/Layout.tsx"
+        ]
+      },
+      {
+        "id": "REQ-11",
+        "summary": "Update any email references in the QuoteRequest page to display gururajXports@gmail.com as the contact email for support or inquiries",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/QuoteRequest.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/QuoteRequest.tsx"
+        ]
+      },
+      {
+        "id": "REQ-9",
+        "summary": "Update the contact email address to gururajXports@gmail.com in the ContactInfo component",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/ContactInfo.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/ContactInfo.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "build-template/README.md",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/components/ContactInfo.tsx",
+    "frontend/src/components/Layout.tsx",
+    "frontend/src/pages/QuoteRequest.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}
